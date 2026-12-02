@@ -1,8 +1,20 @@
-Writer run 2026-12-01 20:34 UTC
+Writer run 2026-12-02 11:19 UTC
 Attempt 1 of 3
-   attempt failed: ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Search as tool is not enabled for api version v1. Use api version v1beta instead.', 'status': 'INVALID_ARGUMENT'}}
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 30s
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 60s
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 120s
+   gemini-2.5-flash still busy; trying the next model
+   attempt failed: ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late
 Attempt 2 of 3
-   attempt failed: ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Search as tool is not enabled for api version v1. Use api version v1beta instead.', 'status': 'INVALID_ARGUMENT'}}
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 30s
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 60s
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 120s
+   gemini-2.5-flash still busy; trying the next model
+   attempt failed: ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late
 Attempt 3 of 3
-   attempt failed: ClientError: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Search as tool is not enabled for api version v1. Use api version v1beta instead.', 'status': 'INVALID_ARGUMENT'}}
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 30s
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 60s
+   gemini-2.5-flash busy (429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '...); waiting 120s
+   gemini-2.5-flash still busy; trying the next model
+   attempt failed: ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late
 No story passed the checks today. Nothing published.
